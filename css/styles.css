@@ -1,0 +1,28 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #c9c4d4;
+    color: #393b32;
+    text-align: center;
+    padding: 15px;
+}
+
+h1{
+    margin: 10px;
+}
+
+nav{
+    text-align: center;
+    background-color:#393b32;
+    padding: 10px;
+}
+
+nav a{
+    color: #c9c4d4;
+    text-decoration: none;
+    margin: 0 35px;
+}
